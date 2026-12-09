@@ -23,4 +23,7 @@ A client may let a primary agent delegate a bounded task to another agent. Depen
 
 Tool-enabled agents can cause real changes. Give them only the access needed, review consequential actions, and verify important results independently. Treat retrieved pages, files, and tool output as untrusted input.
 
+## Where agents are useful diagram
+
+![[Assets/Pasted image 20261208092727.png]]
 Related: [[Reference/AI Concepts/AI Playbooks|AI playbooks]], [[Reference/Agent Tools/MCP/OpenCode MCP|MCP tools]], [[Reference/Agent Tools/File Structure|agent file types]].
