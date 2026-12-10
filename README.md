@@ -9,7 +9,7 @@ tags:
 
 This vault was created with Obsidian and is a practical notebook about local models, coding agents, MCP, skills, and reusable workflows. Start here, then follow the path that matches what you want to do. The keep in mind the main OS I set this up for was windows. **Note: I have no idea what RAM/VRAM you have so please do your own research given your hardware**
 
-**Browse:** [[Setup/Setup|Setup]] · [[Guides/Guides|Guides]] · [[Reference/Reference|Reference]]
+**Browse:** [[Setup/Setup|Setup]] · [[Guides/Guides|Guides]] · [[Reference/Reference|Reference]] · [[MyKB]]
 
 ## Get a local coding setup running
 
@@ -49,7 +49,13 @@ The Ollama, Kit, and OpenCode guides are separate choices; you do not need to in
 - [[Reference/Agent Tools/Agent Skills|Agent Skills format and discovery]]
 - [[Reference/Agent Tools/MCP/OpenCode MCP|MCP servers and OpenCode configuration]]
 - [[Reference/Agent Tools/MCP/Subagent Example|MCP configuration example]]
-- [[How to use MCP with Obsidian]]
+- [[Reference/Agent Tools/MCP/Servers Examples/How to use MCP with Obsidian|Using MCP with Obsidian]]
+
+## Browse Knowledge
+
+[[MyKB/ClassNotes/Database_Management_Index|Class Notes for Database Management Systems]]
+
+[[MyKB/ClassNotes/Data_Structures_Index|Data Structures and Algorithms lecture notes]]
 
 ## Reliability notes
 
